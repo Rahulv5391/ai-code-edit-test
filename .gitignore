@@ -1,0 +1,8 @@
+# added by CodeNavigator to keep build artifacts out of the diff
+node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+.next/
